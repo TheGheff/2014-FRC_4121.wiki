@@ -3,11 +3,16 @@ Programing
 http://www.wbrobotics.com/attachments/article/11/WPILibCookbook.pdf - Documentation of the library of   
             functions and objects used to control the robot.
 
-http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - Video tutorials, Command Based Programming
+http://www.cplusplus.com/ - Good programming resource for syntax and general how to.
+
+
+
+http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - Video tutorials, Command Based 
+
+General
 
 http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
             a lot of information about how to set up and organize a team and pass on good habits.
-
 
 http://thinktank.wpi.edu/Portal
 
