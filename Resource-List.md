@@ -1,20 +1,22 @@
-Programing
+# Resoucers
 
-http://www.wbrobotics.com/attachments/article/11/WPILibCookbook.pdf - Documentation of the library of   
-            functions and objects used to control the robot.
+This is a list of resources and training links that we have found to be useful.   Feel free to add to this list or create new headings anytime an external resource is used. 
 
-http://www.cplusplus.com/ - Good programming resource for syntax and general how to.
+**# Programing**
 
+* http://www.wbrobotics.com/attachments/article/11/WPILibCookbook.pdf - Documentation of the library of   
+             functions and objects used to control the robot.
 
+* http://www.cplusplus.com/ - Good programming resource for syntax and general how to.
 
-http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - Video tutorials, Command Based 
+* http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - Video tutorials, Command Based 
 
-General
+**# General**
 
-http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
+* http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
             a lot of information about how to set up and organize a team and pass on good habits.
 
-http://thinktank.wpi.edu/Portal
+* http://thinktank.wpi.edu/Portal
 
 
 
