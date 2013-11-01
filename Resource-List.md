@@ -1,4 +1,4 @@
-# Resoucers
+# Resouces
 
 This is a list of resources and training links that we have found to be useful.   Feel free to add to this list or create new headings anytime an external resource is used. 
 
