@@ -1,8 +1,18 @@
 ## Philosophy
 Our intention is to build the simplest code base for the robot possible.   This means that all basic functionality (i.e. movement, baseline scoring, troubleshooting hooks, feedback, ect) should be written before any automation or fancy tasks (i.e. one button macros to automate full tasks in tele op, automated vision systems, ect)should be started.   This means that before a task is automated, you need to be able to reliably execute it manually using the controller interface.
 
+## Branching/Merging
+### - Why?
+When working on a specific issue you should branch the code so that the main branch will never have untested or incomplete code committed to it.   Once the issue the branch was created to resolve is finished it can then be merged back into the main branch.
+### - Are we going to do this
+Maybe.  We should talk about it.
+
 ##  Rules for Committing Code
+### - When to Commit
+You should commit when a new feature has been fully tested and reviewed ensuring that it is ready for prime time.
+  
 ### - Commenting Commits
+Every commit should include a title that indicates what was worked on during that programming session.
 ### - Broken or Incomplete Commits
 
 ##  Rules for writing code
