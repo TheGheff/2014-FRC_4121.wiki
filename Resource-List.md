@@ -11,12 +11,14 @@ This is a list of resources and training links that we have found to be useful. 
 
 * http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - Video tutorials, Command Based 
 
+* https://github.com/CardcaptorRLH85/Team0322CommandBasedRobot2012 - Code base from another team (Team 322)
+
+
 **# General**
 
 * http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
             a lot of information about how to set up and organize a team and pass on good habits.
 
 * http://thinktank.wpi.edu/Portal
-
 
 
