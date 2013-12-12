@@ -19,6 +19,9 @@ This is a list of resources and training links that we have found to be useful. 
 * http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
             a lot of information about how to set up and organize a team and pass on good habits.
 
+* http://www.usfirst.org/roboticsprograms/firstplace/frc-kickoff-workshops - how to Resources for Students.
+           has Command Based programming, Smart Dashboard, Robot Builder, and Design Process How to videos.
+
 * http://thinktank.wpi.edu/Portal
 
 
