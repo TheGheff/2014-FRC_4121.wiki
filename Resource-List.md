@@ -26,7 +26,7 @@ This is a list of resources and training links that we have found to be useful. 
 
 **#Pin Layouts:**
 
-*http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Robot%20Power%20Distribution%20Diagram%20(12V%20%26%2024V%20Solenoid).pdf
+* http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Robot%20Power%20Distribution%20Diagram%20(12V%20%26%2024V%20Solenoid).pdf
 
-*http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Digital%20Sidecar.pdf
+* http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Digital%20Sidecar.pdf
 
