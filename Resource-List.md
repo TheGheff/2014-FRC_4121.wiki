@@ -30,6 +30,10 @@ This is a list of resources and training links that we have found to be useful. 
 
 * http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Digital%20Sidecar.pdf
 
+**# WPILIB C++ Update for Windriver:**
+*
+http://http://first.wpi.edu/FRC/c/update/Release
+
 **# DRIVERSTATION AND CONFIG TOOLS:**
 * 
 http://www.ni.com/download/first-robotics-software-2014/4546/en/
