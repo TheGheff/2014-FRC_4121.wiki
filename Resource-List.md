@@ -32,7 +32,7 @@ This is a list of resources and training links that we have found to be useful. 
 
 **# WPILIB C++ Update for Windriver:**
 *
-http://http://first.wpi.edu/FRC/c/update/Release
+http://first.wpi.edu/FRC/c/update/Release
 
 **# DRIVERSTATION AND CONFIG TOOLS:**
 * 
