@@ -4,6 +4,8 @@ This is a list of resources and training links that we have found to be useful. 
 
 **# Programing**
 
+* Robot drive with command template: http://wpilib.screenstepslive.com/s/3120/m/7882/l/85166-driving-the-robot-with-tank-drive-and-joysticks
+
 * http://www.wbrobotics.com/attachments/article/11/WPILibCookbook.pdf - Documentation of the library of   
              functions and objects used to control the robot.
 
