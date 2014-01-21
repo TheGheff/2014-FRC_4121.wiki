@@ -14,6 +14,7 @@ You should commit when a new feature has been fully tested and reviewed ensuring
 ### - Commenting Commits
 Every commit should include a title that indicates what was worked on during that programming session.
 ### - Broken or Incomplete Commits
+Broken or Incomplete commits should have either !!Broken!! or !!Incomplete!!  n the tile of the commit.   The Description should include a description of the broken behavior, what we wanted it to do, and a link to the relevant issue entry.    The the issue entry should have details such as what we expected the code to do, what it is actually doing, and anything we have attempted to do to remedy the issue.
 
 ##  Rules for writing code
 ### - Code Style - K&R 
