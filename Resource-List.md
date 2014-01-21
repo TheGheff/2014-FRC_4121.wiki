@@ -3,6 +3,8 @@
 This is a list of resources and training links that we have found to be useful.   Feel free to add to this list or create new headings anytime an external resource is used. 
 
 **# Programing**
+*Class List
+  * http://amhsrobotics.com/oldsitev3/wpilib/html/annotated.html
 
 * Robot drive with command template: 
   * http://wpilib.screenstepslive.com/s/3120/m/7882/l/85166-driving-the-robot-with-tank-drive-and-joysticks
