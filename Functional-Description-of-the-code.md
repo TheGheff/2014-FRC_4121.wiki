@@ -1,1 +1,74 @@
-   d
+This is the documentation for how the code is structured and flows.   
+
+
+#I/O 
+- This is a breakdown of what Commands are tied to each button and joystick.
+
+##Left Joystick
+###Trigger
+ - it was decided that the trigger buttons should not be used because they are easy to hit accidentally
+
+##Right Joystick
+###Trigger
+ - it was decided that the trigger buttons should not be used because they are easy to hit accidentally
+
+
+#Subsystems
+are individual components of the the robot that can be linked together by commands.
+- Subsystem descriptions should be formatted as such
+Title 
+Constructor Arguments
+Public Variables
+Public Methods
+Private Variables
+Private Methods
+
+Instances of the subsystem with the constructor arguments used to define them.
+
+###Chassis
+####Constructor Arguments - none
+####Public Variables - none
+####Public Methods
+**Chassis();** - Constructor, This creates a new instance of the class, new instances of all the private member variables and initializes all pertinent values.
+
+**void InitDefaultCommand();** - 
+
+**void autoDriveSystem(float _left_, float _right_);** - This function is to be used ONLY in autonomous mode to drive the robot.
+
+1.   _float left_ - Used to pass in the speed of the left side drive motor, a value of 1 is full speed, .5 is half speed.
+
+1.  _float right_ - Used to pass in the speed of the right side drive motor, a value of 1 is full speed, .5 is half speed.
+
+**void Chassis::driveWithJoystick(Joystick *stickL, Joystick *stickR);** - This is used to drive the robot in using Tank Mode (each joystick is tied to one set of wheels).
+
+1.  _Joystick *stickL_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Left side drive wheels.
+
+1.  _Joystick *stickR_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Right side drive wheels. 
+
+**void precisionDriveSystem(Joystick *stickL, Joystick *stickR);**- This is for precision driving using Tank Mode (each joystick is tied to one set of wheels).  The joystick inputs should be halved.
+
+1.  _Joystick *stickL_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Left side drive wheels.
+
+1.  _Joystick *stickR_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Right side drive wheels. 
+
+
+Private Variables
+_RobotDrive *robotDrive;_ - This is a pointer to an instance of a class (RobotDrive) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to a chassis that uses a two motor differential drive for steering.
+
+Jaguar *frontLeftMotor - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to
+
+
+Jaguar *frontRightMotor; - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to 
+
+Private Methods
+None
+
+
+###Extend Relay
+
+###Retract Relay
+
+#Commands
+
+
+#Autonomous
