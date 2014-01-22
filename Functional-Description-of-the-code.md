@@ -55,10 +55,10 @@ Instances of the subsystem with the constructor arguments used to define them.
 Private Variables
 _RobotDrive *robotDrive;_ - This is a pointer to an instance of a class (RobotDrive) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to a chassis that uses a two motor differential drive for steering.
 
-Jaguar *frontLeftMotor - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to
+Jaguar *frontLeftMotor - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to a Jaguar Motor Controller run off of the digital sidecar.
 
 
-Jaguar *frontRightMotor; - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to 
+Jaguar *frontRightMotor; - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to  a Jaguar Motor Controller run off of the digital sidecar.
 
 Private Methods
 None
