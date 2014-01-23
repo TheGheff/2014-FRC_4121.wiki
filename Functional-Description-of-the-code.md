@@ -45,7 +45,8 @@ Instances of the subsystem with the constructor arguments used to define them.
 
   1.  _Joystick *stickR_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Right side drive wheels. 
 
-**void precisionDriveSystem(Joystick *stickL, Joystick *stickR);**- This is for precision driving using Tank Mode (each joystick is tied to one set of wheels).  The joystick inputs should be halved.
+**void precisionDriveSystem(Joystick *stickL, Joystick *stickR);**- This is for precision driving using Tank Mode (each joystick is tied to one set of wheels).  The joystick inputs should be halved. 
+Currently, the precisionDrive will not switch back.
 
   1.  _Joystick *stickL_ - is a pointer to an instance of the Joystick class, the instance pointed to by this pointer will be tied to the Left side drive wheels.
 
