@@ -35,9 +35,9 @@ Instances of the subsystem with the constructor arguments used to define them.
 
 **void autoDriveSystem(float _left_, float _right_);** - This function is to be used ONLY in autonomous mode to drive the robot.
 
-  1.   _float left_ - Used to pass in the speed of the left side drive motor, a value of 1 is full speed, .5 is half speed.
+  1.   _float left_ - Used to pass in the speed of the left side drive motor, a value of 1 is full speed, .5 is half speed. Values range from -1.0 to 1.0
 
-  1.  _float right_ - Used to pass in the speed of the right side drive motor, a value of 1 is full speed, .5 is half speed.
+  1.  _float right_ - Used to pass in the speed of the right side drive motor, a value of 1 is full speed, .5 is half speed. Values range from -1.0 to 1.0
 
 **void Chassis::driveWithJoystick(Joystick *stickL, Joystick *stickR);** - This is used to drive the robot in using Tank Mode (each joystick is tied to one set of wheels).
 
