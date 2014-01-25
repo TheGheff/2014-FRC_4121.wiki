@@ -74,11 +74,11 @@ none
 ###Public Variables-
 none
 ###Public Methods-
-####void WinchSubsystem::InitDefaultCommand () { 
-####void WinchSubsystem::On() { 
-Turns on some lights in the relay section.
-####void WinchSubsystem::Off() { 
-Turns off some lights in the relay section.
+####void InitDefaultCommand 
+####void Retract()
+Pulls back the winch
+####void Release()
+Releases the launcher
 ###Private Variables
 Relay *relay1, *relay2;
 
@@ -92,13 +92,19 @@ Jaguar *winchMotor, *feederMotor;
 
 1. *feederMotor- Runs the wheels which pulls the ball back.
 
+
+
 ###Extend Relay
 
-DISENGAGE_WINCH - This is a launches the catapult.
+DISENGAGE_WINCH - This launches the catapult.
+
+JoystickButton(driveStickR, THUMB_BUTTON_UP);- This button releases the winch.
 
 ###Retract Relay
 
 ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
+
+JoystickButton(driveStickR, THUMB_BUTTON_DOWN);- This button retracts the winch.
 
 #Commands
 
