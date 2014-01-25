@@ -26,8 +26,10 @@ Private Methods
 Instances of the subsystem with the constructor arguments used to define them.
 
 ###Chassis
-####Constructor Arguments - none
-####Public Variables - none
+####Constructor Arguments
+ - none
+####Public Variables
+ - none
 ####Public Methods
 **Chassis();** - Constructor, This creates a new instance of the class, new instances of all the private member variables and initializes all pertinent values.
 
@@ -74,3 +76,25 @@ None
 
 
 #Autonomous
+
+
+###Winch 
+####Constructor Arguments-
+
+####Public Variables-
+none
+####Public Methods-
+##void WinchSubsystem::InitDefaultCommand () { 
+##void WinchSubsystem::On() { - Turns on some lights in the relay section.
+##void WinchSubsystem::Off() { - Turns off some lights in the relay section.
+####Private Variables
+Relay *relay1, *relay2;
+1. *relay1- This is for initiating the retraction of the launcher.
+2. *relay2- This is the relay for releasing the launcher.
+Jaguar *winchMotor, *feederMotor;
+1. *winchMotor- Actually retracts the motor for retracting.
+2. *feederMotor- Runs the wheels which pulls the ball back.
+###Extend Relay
+1. DISENGAGE_WINCH - This is a launches the catapult.
+###Retract Relay
+1. ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
