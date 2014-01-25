@@ -68,10 +68,6 @@ Private Methods
 None
 
 
-###Extend Relay
-
-###Retract Relay
-
 ##Winch 
 ###Constructor Arguments-
 none
@@ -96,11 +92,11 @@ Jaguar *winchMotor, *feederMotor;
 
 ###Extend Relay
 
-1. DISENGAGE_WINCH - This is a launches the catapult.
+DISENGAGE_WINCH - This is a launches the catapult.
 
 ###Retract Relay
 
-1. ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
+ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
 
 #Commands
 
