@@ -75,8 +75,10 @@ none
 none
 ###Public Methods-
 ####void WinchSubsystem::InitDefaultCommand () { 
-####void WinchSubsystem::On() { - Turns on some lights in the relay section.
-####void WinchSubsystem::Off() { - Turns off some lights in the relay section.
+####void WinchSubsystem::On() { 
+Turns on some lights in the relay section.
+####void WinchSubsystem::Off() { 
+Turns off some lights in the relay section.
 ###Private Variables
 Relay *relay1, *relay2;
 
