@@ -72,19 +72,13 @@ None
 
 ###Retract Relay
 
-#Commands
-
-
-#Autonomous
-
-
 ###Winch 
 ####Constructor Arguments-
 
 ####Public Variables-
 none
 ####Public Methods-
-##void WinchSubsystem::InitDefaultCommand () { 
+####void WinchSubsystem::InitDefaultCommand () { 
 ##void WinchSubsystem::On() { - Turns on some lights in the relay section.
 ##void WinchSubsystem::Off() { - Turns off some lights in the relay section.
 ####Private Variables
@@ -98,3 +92,9 @@ Jaguar *winchMotor, *feederMotor;
 1. DISENGAGE_WINCH - This is a launches the catapult.
 ###Retract Relay
 1. ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
+#Commands
+
+
+#Autonomous
+
+
