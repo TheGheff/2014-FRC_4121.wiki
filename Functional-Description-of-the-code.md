@@ -64,7 +64,7 @@ Currently, the precisionDrive will not switch back.
 
   Jaguar *frontRightMotor; - This is a pointer to an instance of a class (Jaguar) native to WPILIB. In the configuration we have used (The class has multiple parameterized  constructors, called constructor overloading) it creates a class that refers to  a Jaguar Motor Controller run off of the digital sidecar.
 
-Private Methods
+###Private Methods
 None
 
 
@@ -112,11 +112,31 @@ JoystickButton(driveStickR, THUMB_BUTTON_DOWN);- This button retracts the winch.
 
 ##Feeder
 ###Constructor Arguments-
-none
+LoaderSubsystem() : Subsystem("LoaderSubsystem") {
+Loader subsystem constructor
 ###Public Variables-
-none
-###Public Methods-
 
+###Public Methods
+####void InitDefaultCommand()
+####void LoaderOn()
+Turns the feeder motor on.
+####void LoaderOff()
+Turns the feeder motor off.
+####void RelayExtend()
+Makes sure the solenoid is retracted and then extends the solenoid.
+####void RelayRetract()
+Makes sure the solenoid is extended so that it can be retracted.
+####void StopEverything()
+Stops the motor and prevents retraction and extension.
+
+###Private Variables-
+####*feederMotor-
+Runs the motor on the feeding mechanism.
+####*extendSolenoid-
+Initiates the extension of the solenoid on the feeder.
+####*retractSolenoid 
+Initiates the retraction of the solenoid on the feeder.
+###Private Methods
 #Commands
 
 
