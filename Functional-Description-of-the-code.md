@@ -134,7 +134,7 @@ Stops the motor and prevents retraction and extension.
 1.*extendSolenoid-
 Initiates the extension of the solenoid on the feeder.
 
-1.*retractSolenoid
+2.*retractSolenoid
 Initiates the retraction of the solenoid on the feeder.
 
 ####Jaguar*feederMotor
