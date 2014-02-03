@@ -133,6 +133,7 @@ Stops the motor and prevents retraction and extension.
 ####Relay*extendSolenoid, *retractSolenoid
 1.*extendSolenoid-
 Initiates the extension of the solenoid on the feeder.
+
 1.*retractSolenoid
 Initiates the retraction of the solenoid on the feeder.
 
