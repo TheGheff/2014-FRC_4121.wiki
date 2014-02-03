@@ -110,6 +110,13 @@ ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
 
 JoystickButton(driveStickR, THUMB_BUTTON_DOWN);- This button retracts the winch.
 
+##Feeder
+###Constructor Arguments-
+none
+###Public Variables-
+none
+###Public Methods-
+
 #Commands
 
 
