@@ -79,6 +79,10 @@ none
 Pulls back the winch
 ####void Release()
 Releases the launcher
+####void RetractHold();
+Holds launcher in a retracted state without the winch running
+####void StopEverything();
+Stops the winch and relays so that system does not retract or launch
 ###Private Variables
 Relay *relay1, *relay2;
 
