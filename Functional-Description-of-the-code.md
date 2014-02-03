@@ -130,12 +130,16 @@ Makes sure the solenoid is extended so that it can be retracted.
 Stops the motor and prevents retraction and extension.
 
 ###Private Variables-
-####*feederMotor-
-Runs the motor on the feeding mechanism.
-####*extendSolenoid-
+####Relay*extendSolenoid, *retractSolenoid
+1.*extendSolenoid-
 Initiates the extension of the solenoid on the feeder.
-####*retractSolenoid 
+2.*retractSolenoid
 Initiates the retraction of the solenoid on the feeder.
+
+####Jaguar*feederMotor
+1.*feederMotor-
+Runs the motor on the feeding mechanism. 
+
 ###Private Methods
 #Commands
 
