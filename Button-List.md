@@ -1,16 +1,17 @@
 **Button name - joystick #ButtonNumber**
-*loaderIngest - left #4
 
-*loaderEject - left #5
+* loaderIngest - left #4
 
-*loaderStop - left #3
+* loaderEject - left #5
 
-*precisionDrive - left #2
+* loaderStop - left #3
 
-*loaderSolenoidUp - right #6
+* precisionDrive - left #2
 
-*loaderSolenoidDown - right #7
+* loaderSolenoidUp - right #6
 
-*retractWinch - right #2
+* loaderSolenoidDown - right #7
 
-*releaseWinch - right #3
+* retractWinch - right #2
+
+* releaseWinch - right #3
