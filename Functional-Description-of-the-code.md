@@ -74,7 +74,7 @@ none
 ###Public Variables-
 none
 ###Public Methods-
-####void InitDefaultCommand 
+####void InitDefaultCommand() 
 ####void Retract()
 Pulls back the winch
 ####void Release()
@@ -83,64 +83,76 @@ Releases the launcher
 Holds launcher in a retracted state without the winch running
 ####void StopEverything();
 Stops the winch and relays so that system does not retract or launch
+####bool ReadWinchRetractLimitSwitch()
+gets information from the retract limit switch to see if it has been tripped.
+####bool ReadWinchExtendLimitSwitch()
+gets information from the extend limit switch to see if it has been tripped.
 ###Private Variables
-Relay *relay1, *relay2;
+DoubleSolenoid *winchSol;
 
-1. *relay1- This is for initiating the retraction of the launcher.
+1. *winchSol- This is for initiating the retraction or release of the launcher.
 
-1. *relay2- This is the relay for releasing the launcher.
-
-Jaguar *winchMotor, *feederMotor;
+Jaguar *winchMotor;
 
 1. *winchMotor- Actually retracts the motor for retracting.
 
-1. *feederMotor- Runs the wheels which pulls the ball back.
+DigitalInput *retractLimitSwitch, *extendLimitSwitch;
 
+1.*extendLimitSwitch-when hit, stops the winch from releasing further
+1.*retractLimitSwitch-when hit, stops the winch from retracting further
 
-
-###Extend Relay
-
-DISENGAGE_WINCH - This launches the catapult.
 
 JoystickButton(driveStickR, THUMB_BUTTON_UP);- This button releases the winch.
-
-###Retract Relay
-
-ENGAGE_WINCH - Initiates pulling the launcher back in preparation to shoot.
-
 JoystickButton(driveStickR, THUMB_BUTTON_DOWN);- This button retracts the winch.
 
-##Feeder
-###Constructor Arguments-
-LoaderSubsystem() : Subsystem("LoaderSubsystem") {
-Loader subsystem constructor
-###Public Variables-
 
+##Loader
+###Constructor Arguments-
+none
+###Public Variables-
+none
 ###Public Methods
 ####void InitDefaultCommand()
-####void LoaderOn()
-Turns the feeder motor on.
-####void LoaderOff()
-Turns the feeder motor off.
-####void RelayExtend()
-Makes sure the solenoid is retracted and then extends the solenoid.
-####void RelayRetract()
-Makes sure the solenoid is extended so that it can be retracted.
+####void RunLoader()
+Turns the feeder motor counterclockwise to bring ball in.
+####void Eject()
+Makes the feeder motor run clockwise to spit the ball out
+####bool ReadLoaderRetractLimitSwitch()
+gets information from the retract limit switch to see if it has been tripped or not
+####bool ReadLoaderExtendLimitSwitch()
+gets information from the extend limit switch to see if it has been tripped or not
+####void RaiseLoader()
+sets the loader solenoid to reverse which will make the loader mechanism raise
+####void LowerLoader()
+sets the loader solenoid to forward which will make the loader mechanism lower
+####void StopLoader()
+stops the loader solenoid which stops the loader mechanism from raising or lowering
 ####void StopEverything()
-Stops the motor and prevents retraction and extension.
+Stops the feeder motor and stops the loader solenoid preventing the feeder mechanism from running, raising or lowering.
 
 ###Private Variables-
-####Relay*extendSolenoid, *retractSolenoid
-1.*extendSolenoid-
-Initiates the extension of the solenoid on the feeder.
-
-2.*retractSolenoid
-Initiates the retraction of the solenoid on the feeder.
+####DoubleSolenoid *loaderSol;
+1.*loaderSol-
+Initiates the reversal or release of the double solenoid to raise or lower the feeder respectively.
 
 ####Jaguar*feederMotor
 *feederMotor-
 Runs the motor on the feeding mechanism. 
 
+####DigitalInput *retractLimitSwitch, *extendLimitSwitch;
+
+1. *retractLimitSwitch- when hit, stops the lowering of the feeding mechanism
+1. *extendLimitSwitch-when hit, stops the raising of the feeding mechanism
+
+JoystickButton(driveStickR, LEFT_SIDE_UP)-WhenPressed(new ExtendLoaderCommand());
+
+JoystickButton(driveStickR, LEFT_SIDE_DOWN)-WhenPressed(new RetractLoaderCommand());
+
+JoystickButton(driveStickL,THUMB_BUTTON_LEFT)-WhenPressed(new ActivateLoader())
+
+JoystickButton(driveStickL,THUMB_BUTTON_RIGHT)-WhenPressed(new EjectLoader());
+
+JoystickButton(driveStickL,THUMB_BUTTON_UP)-WhenPressed(new StopEverything())
 ###Private Methods
 #Commands
 
