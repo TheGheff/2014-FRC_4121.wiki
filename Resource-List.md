@@ -54,4 +54,6 @@ http://wpilib.screenstepslive.com/s/3120/m/7913/l/79736-debugging-a-robot-progra
 
 
 **# TROUBLESHOOTING GUIDES:**
+http://www.chiefdelphi.com/forums/showthread.php?t=83000 - switch wireing
+
 http://team358.org/files/programming/ControlSystem2009-/troubleshooting/Control%20System%20Status.PDF
