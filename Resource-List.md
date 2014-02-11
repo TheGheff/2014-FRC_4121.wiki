@@ -49,5 +49,9 @@ http://www.ni.com/download/first-robotics-software-2014/4546/en/
 *
 http://wpilib.screenstepslive.com/s/3120/m/7913/l/79736-debugging-a-robot-program
 
-**# Thingiverse Files: **
+**# THINGIVERSE FILES: **
 * https://www.thingiverse.com/thing:245091
+
+
+**# TROUBLESHOOTING GUIDES:**
+http://team358.org/files/programming/ControlSystem2009-/troubleshooting/Control%20System%20Status.PDF
