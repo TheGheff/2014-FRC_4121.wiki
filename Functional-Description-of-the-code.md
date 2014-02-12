@@ -170,6 +170,45 @@ JoystickButton(driveStickL,THUMB_BUTTON_RIGHT)-WhenPressed(new EjectLoader());
 
 JoystickButton(driveStickL,THUMB_BUTTON_UP)-WhenPressed(new StopEverything())
 ####Private Methods
+
+none
+
+###WinchSubsystem
+
+####Constructor Arguments
+
+none
+
+####Public Variables
+
+none
+
+####Public Methods
+
+**void Retract()** - Reverses the double solenoid and activates the winch motor
+
+**void RetractHold()** - Keeps the double solenoid in reverse, but stops the motor
+
+**void Release()** - Sets the double solenoid in forward and stops the motor
+
+**void StopEverything()** - Sets the double solenoid off and stops the winch motor
+
+**bool ReadWinchRetractLimitSwitch()** - Checks to see if the catapult is too far inward; true if it is
+
+**bool ReadWinchExtendLimitSwitch()** - Checks to see if the catapult is extended too far; true if it is
+
+####Private Variables
+
+DoubleSolenoid *sol1 - controls whether the winch should pull the catapult back or release it
+
+Jaguar *winchMotor - Motor which pulls the catapult backward
+
+DigitalInput *retractLimitSwitch, *extendLimitSwitch - Used to see if the catapult is outside of a certain range
+
+####Private Methods
+
+none
+
 #Commands
 
 
