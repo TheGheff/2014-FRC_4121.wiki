@@ -211,6 +211,34 @@ DigitalInput *retractLimitSwitch, *extendLimitSwitch - Used to see if the catapu
 
 none
 
+
+
+###DriverStationLCDSystem
+
+####Constructor Arguments
+
+none
+
+####Public Variables
+
+none
+
+####Public Methods
+
+**void ClearLCD()** - Prints empty values to clear the user console
+
+**void updateLCD(int, Gyro*, Encoder*, Encoder*, ADXL345_I2C*)** - updates the user console with all sensor data
+
+**void testUpdate(char*)** - Updates the user console with a debug string
+
+####Private Variables
+
+DriverStationLCD *dsLCDSystem - contains the instance of the the user console
+
+####Private Methods
+
+none
+
 #Commands
 
 
@@ -238,5 +266,24 @@ int exampleVariable - Description
 int exampleVariable - Description
 
 ####Private Methods
+
+**void exampleMethod()** - Description
+
+
+###Command
+
+####Constructor Arguments
+
+int exampleVariable - Description
+
+####Subsystem tied to
+
+exampleSubsystem
+
+####Variables
+
+int exampleVariable - Description
+
+####Methods
 
 **void exampleMethod()** - Description
