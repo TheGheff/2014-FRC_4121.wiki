@@ -28,9 +28,12 @@ Instances of the subsystem with the constructor arguments used to define them.
 ###Chassis
 ####Constructor Arguments
  - none
+
 ####Public Variables
  - none
+
 ####Public Methods
+
 **Chassis();** - Constructor, This creates a new instance of the class, new instances of all the private member variables and initializes all pertinent values.
 
 **void InitDefaultCommand();** - 
@@ -68,26 +71,39 @@ Currently, the precisionDrive will not switch back.
 None
 
 
-##Winch 
-###Constructor Arguments-
+###Winch 
+####Constructor Arguments-
 none
-###Public Variables-
+####Public Variables-
 none
-###Public Methods-
-####void InitDefaultCommand() 
-####void Retract()
+####Public Methods-
+**void InitDefaultCommand**
+
+**void Retract()**
+
 Pulls back the winch
-####void Release()
+
+**void Release()**
+
 Releases the launcher
-####void RetractHold();
+
+**void RetractHold();**
+
 Holds launcher in a retracted state without the winch running
-####void StopEverything();
+
+**void StopEverything();**
+
 Stops the winch and relays so that system does not retract or launch
-####bool ReadWinchRetractLimitSwitch()
+
+**bool ReadWinchRetractLimitSwitch()**
+
 gets information from the retract limit switch to see if it has been tripped.
-####bool ReadWinchExtendLimitSwitch()
+
+**bool ReadWinchExtendLimitSwitch()**
+
 gets information from the extend limit switch to see if it has been tripped.
-###Private Variables
+
+####Private Variables
 DoubleSolenoid *winchSol;
 
 1. *winchSol- This is for initiating the retraction or release of the launcher.
@@ -106,40 +122,40 @@ JoystickButton(driveStickR, THUMB_BUTTON_UP);- This button releases the winch.
 JoystickButton(driveStickR, THUMB_BUTTON_DOWN);- This button retracts the winch.
 
 
-##Loader
-###Constructor Arguments-
+###Loader
+####Constructor Arguments-
 none
-###Public Variables-
+####Public Variables-
 none
-###Public Methods
-####void InitDefaultCommand()
-####void RunLoader()
+####Public Methods
+**void InitDefaultCommand()**
+**void RunLoader()**
 Turns the feeder motor counterclockwise to bring ball in.
-####void Eject()
+**void Eject()**
 Makes the feeder motor run clockwise to spit the ball out
-####bool ReadLoaderRetractLimitSwitch()
+**bool ReadLoaderRetractLimitSwitch()**
 gets information from the retract limit switch to see if it has been tripped or not
-####bool ReadLoaderExtendLimitSwitch()
+**bool ReadLoaderExtendLimitSwitch()**
 gets information from the extend limit switch to see if it has been tripped or not
-####void RaiseLoader()
+**void RaiseLoader()**
 sets the loader solenoid to reverse which will make the loader mechanism raise
-####void LowerLoader()
+**void LowerLoader()**
 sets the loader solenoid to forward which will make the loader mechanism lower
-####void StopLoader()
+**void StopLoader()**
 stops the loader solenoid which stops the loader mechanism from raising or lowering
-####void StopEverything()
+**void StopEverything()**
 Stops the feeder motor and stops the loader solenoid preventing the feeder mechanism from running, raising or lowering.
 
-###Private Variables-
-####DoubleSolenoid *loaderSol;
+####Private Variables-
+*DoubleSolenoid *loaderSol;
 1.*loaderSol-
 Initiates the reversal or release of the double solenoid to raise or lower the feeder respectively.
 
-####Jaguar*feederMotor
+Jaguar*feederMotor
 *feederMotor-
 Runs the motor on the feeding mechanism. 
 
-####DigitalInput *retractLimitSwitch, *extendLimitSwitch;
+DigitalInput *retractLimitSwitch, *extendLimitSwitch;
 
 1. *retractLimitSwitch- when hit, stops the lowering of the feeding mechanism
 1. *extendLimitSwitch-when hit, stops the raising of the feeding mechanism
@@ -153,10 +169,33 @@ JoystickButton(driveStickL,THUMB_BUTTON_LEFT)-WhenPressed(new ActivateLoader())
 JoystickButton(driveStickL,THUMB_BUTTON_RIGHT)-WhenPressed(new EjectLoader());
 
 JoystickButton(driveStickL,THUMB_BUTTON_UP)-WhenPressed(new StopEverything())
-###Private Methods
+####Private Methods
 #Commands
 
 
 #Autonomous
 
 
+Template for documentation::
+
+###Subsystem
+
+####Constructor Arguments
+
+int exampleVariable - Description
+
+####Public Variables
+
+int exampleVariable - Description
+
+####Public Methods
+
+**void exampleMethod()** - Description
+
+####Private Variables
+
+int exampleVariable - Description
+
+####Private Methods
+
+**void exampleMethod()** - Description
