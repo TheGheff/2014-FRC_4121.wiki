@@ -241,8 +241,67 @@ none
 
 #Commands
 
+###ActivateLoader
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+LoaderSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+Execute activates the RunLoader command in LoaderSubsystem and then ends the command.
+
+###AutoDoNothing
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+none - tied to autonomous
+
+####Variables
+
+none
+
+####Description of execution
+
+Activates during autonomous; just waits for 1 millisecond and exits
+
+###DeactivateLoader
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+LoaderSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+Activates the StopEveything function in LoaderSubsystem and then exits.
+
+
+
 
 #Autonomous
+
+Activates AutoDoNothing command, which waits and exits
+
 
 
 #-=-=-Template for documentation-=-=-
@@ -284,6 +343,6 @@ exampleSubsystem
 
 int exampleVariable - Description
 
-####Methods
+####Description of execution
 
-**void exampleMethod()** - Description
+Description
