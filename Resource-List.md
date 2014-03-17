@@ -31,7 +31,7 @@ This is a list of resources and training links that we have found to be useful. 
 
 * http://thinktank.wpi.edu/Portal
 
-* https://drive.google.com/file/d/0B6fmQbS8SQcfMWJEYm9NRWdVbGM/edit?usp=sharing - Wiring Diagram
+* https://drive.google.com/file/d/0B6fmQbS8SQcfMWJEYm9NRWdVbGM/edit?usp=sharing - Checklists
 
 **#Pin Layouts:**
 
