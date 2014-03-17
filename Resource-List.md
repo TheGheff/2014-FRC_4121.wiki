@@ -33,6 +33,8 @@ This is a list of resources and training links that we have found to be useful. 
 
 * https://drive.google.com/file/d/0B6fmQbS8SQcfMWJEYm9NRWdVbGM/edit?usp=sharing - Checklists
 
+* https://www.lucidchart.com/publicSegments/view/52deecc5-94dc-4637-a4bb-31670a00c441 - Wiring Diagram
+
 **#Pin Layouts:**
 
 * http://www.usfirst.org/sites/default/files/uploadedFiles/Robotics_Programs/FRC/Game_and_Season__Info/2012_Assets/Robot%20Power%20Distribution%20Diagram%20(12V%20%26%2024V%20Solenoid).pdf
