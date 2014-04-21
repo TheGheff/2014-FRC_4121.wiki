@@ -23,7 +23,9 @@ This is a list of resources and training links that we have found to be useful. 
 
 **# General**
 
-*https://github.com/Team254/CheesyVision
+* http://www.chiefdelphi.com/forums/showthread.php?t=128723&highlight=vision+systems
+
+* https://github.com/Team254/CheesyVision
 
 * http://www.usfirst.org/community/volunteers/fsm_training_calls#FRC - Ask an Expert and Mentor resources, 
             a lot of information about how to set up and organize a team and pass on good habits.
