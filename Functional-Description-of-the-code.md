@@ -295,12 +295,64 @@ none
 
 Activates the StopEveything function in LoaderSubsystem and then exits.
 
+###DriveWithJoystick
 
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+chassisSubsytem
+
+####Variables
+
+none
+
+####Description of execution
+
+Calls chassis and sets teleop drive to use the joysticks
+
+###EjectLoader
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+loaderSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+sets the loader to eject mode
+
+###EmergencyStop
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+chassisSubsystem, loaderSubsystem, winchSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+Sets each subsystem to StopEverything mode
 
 
 #Autonomous
 
-Activates AutoDoNothing command, which waits and exits
+Activates AutonomousScheduler, which drives the robot forward a few feet and stops. This utilizes AutoDriveXs.
 
 
 
