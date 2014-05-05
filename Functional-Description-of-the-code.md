@@ -349,6 +349,78 @@ none
 
 Sets each subsystem to StopEverything mode
 
+###ExtendLoaderCommand
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+loaderSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+sets the loaderSubsytem to the LowerLoader state
+
+###HoldWinch
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+winchSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+sets the winchSubsystem to the RetractHold state
+
+###PrecisionDrive
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+chassisSubsystem
+
+####Variables
+
+none
+
+####Description of execution
+
+does nothing
+
+###PullBackWinch
+
+####Constructor Arguments
+
+none
+
+####Subsystem tied to
+
+none but should be winchSubsystem
+
+####Variables
+
+bool should_exit;
+
+####Description of execution
+
+checks the state of the solenoids of the loader. If the solenoids read that the loader is extended and the limit switches have not been switched (reads false), the winch will pull down. Else, the winch will hold. 
+
 
 #Autonomous
 
