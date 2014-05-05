@@ -6,8 +6,8 @@ This is a list of resources and training links that we have found to be useful. 
 *Class List
   * http://amhsrobotics.com/oldsitev3/wpilib/html/annotated.html
 
-*Vision processing
-  *http://wpilib.screenstepslive.com/s/3120/m/8731/l/91395-c-java-code
+* Vision processing
+  * http://wpilib.screenstepslive.com/s/3120/m/8731/l/91395-c-java-code
 
 * Robot drive with command template: 
   * http://wpilib.screenstepslive.com/s/3120/m/7882/l/85166-driving-the-robot-with-tank-drive-and-joysticks
